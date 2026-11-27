@@ -1,0 +1,99 @@
+backend:
+  name: github
+  repo: didiermavunguofficiel/Site-Didier
+  branch: main
+  base_url: "https://site-didier-oauth.medardatibu440.workers.dev"
+  auth_endpoint: "/auth"
+
+publish_mode: simple
+media_folder: assets/agenda
+public_folder: assets/agenda
+
+collections:
+  - name: agenda
+    label: Agenda
+    files:
+      - name: programmes
+        label: Programmes et annonces
+        file: data/agenda.json
+        format: json
+        fields:
+          - label: Annonces (sans limite prédéfinie)
+            name: items
+            widget: list
+            hint: "Ajoutez autant d’annonces que nécessaire. Les visiteurs du site peuvent les consulter, mais pas les modifier."
+            summary: "{{fields.title}} — {{fields.category}}"
+            fields:
+              - label: Nom de l’événement
+                name: title
+                widget: string
+              - label: Catégorie
+                name: category
+                widget: select
+                options:
+                  - label: Concert ou veillée
+                    value: concert
+                  - label: Album ou sortie musicale
+                    value: album
+                  - label: Média ou rencontre
+                    value: media
+                  - label: Programme ou participation
+                    value: programme
+              - label: Date ou période
+                name: date
+                widget: string
+                hint: "Saisie par l’administrateur. Exemple : 12 Déc 2026."
+              - label: Ville
+                name: city
+                widget: string
+                required: false
+              - label: Lieu (salle, plateforme, scène…)
+                name: venue
+                widget: string
+                hint: "Saisie par l’administrateur. Exemple : Salle X ou YouTube & plateformes."
+              - label: Heure
+                name: time
+                widget: string
+                hint: "Saisie par l’administrateur. Exemple : 20h00."
+              - label: Accès / action
+                name: action_type
+                widget: select
+                options:
+                  - label: Réserver — code USSD *1122#
+                    value: reserve
+                  - label: Entrée libre
+                    value: free
+                  - label: Plus d’infos
+                    value: info
+                hint: "Pour « Réserver », le téléphone ouvre le composeur USSD avec *1122#. Le visiteur confirme le lancement et suit les instructions de l’opérateur. Numéro M-Pesa : +243 817 686 705."
+              - label: Statut
+                name: status
+                widget: select
+                required: false
+                options:
+                  - label: Complet
+                    value: Complet
+                  - label: Reporté
+                    value: Reporté
+                  - label: Sur invitation
+                    value: Sur invitation
+              - label: Détails
+                name: description
+                widget: text
+                required: false
+              - label: Libellé du lien d’information
+                name: info_label
+                widget: string
+                required: false
+              - label: Lien externe d’information (optionnel)
+                name: info_url
+                widget: string
+                required: false
+              - label: Placer dans l’archive des dates passées
+                name: archived
+                widget: boolean
+                default: false
+              - label: Afficher sur le site
+                name: published
+                widget: boolean
+                default: true
