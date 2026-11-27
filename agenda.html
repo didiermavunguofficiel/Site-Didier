@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Programmes, concerts et prochaines sorties de Didier Mavungu Officiel." />
+    <meta name="theme-color" content="#0b0e14" />
+    <title>Agenda & programmes — Didier Mavungu Officiel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html#accueil" aria-label="Didier Mavungu Officiel, accueil">
+        <span class="wordmark-mark" aria-hidden="true">DM</span>
+        <span class="wordmark-name">Didier Mavungu<span>Officiel</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Ouvrir le menu</span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+        <a href="index.html#accueil">Accueil</a>
+        <a href="musique.html">Musique & clips</a>
+        <a href="biographie.html">Biographie</a>
+        <a href="agenda.html" aria-current="page">Agenda</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="header-cta" href="https://www.youtube.com/@didiermavunguofficiel471" target="_blank" rel="noopener noreferrer">
+        Écouter maintenant <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="agenda-section section-pad" id="agenda" aria-labelledby="agenda-title">
+        <div class="agenda-heading">
+          <div>
+            <p class="eyebrow"><span></span> Projets & prochaines dates</p>
+            <h1 id="agenda-title">L’agenda <em>à venir.</em></h1>
+          </div>
+          <p>Les annonces seront publiées ici manuellement, selon les programmes que vous déciderez de partager.</p>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <span class="agenda-icon" aria-hidden="true">✳</span>
+            <p class="eyebrow"><span></span> Concerts</p>
+            <h2>Concerts & veillées</h2>
+            <p>Aucune date publiée pour le moment.</p>
+            <span class="program-status">En attente d’annonce</span>
+          </article>
+          <article class="program-card">
+            <span class="agenda-icon" aria-hidden="true">♪</span>
+            <p class="eyebrow"><span></span> Musique</p>
+            <h2>Albums à venir</h2>
+            <p>Aucune sortie annoncée pour le moment.</p>
+            <span class="program-status">En attente d’annonce</span>
+          </article>
+          <article class="program-card">
+            <span class="agenda-icon" aria-hidden="true">✧</span>
+            <p class="eyebrow"><span></span> Ministère</p>
+            <h2>Programmes & participations</h2>
+            <p>Les prochaines activités seront ajoutées ici lorsqu’elles seront confirmées.</p>
+            <span class="program-status">En attente d’annonce</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="index.html#accueil">
+        <span class="wordmark-mark" aria-hidden="true">DM</span>
+        <span class="wordmark-name">Didier Mavungu<span>Officiel</span></span>
+      </a>
+      <span class="footer-copy">© <span id="year">2026</span> Didier Mavungu Officiel. Tous droits réservés.</span>
+      <a class="back-top" href="index.html#accueil">Retour à l’accueil <span aria-hidden="true">↑</span></a>
+    </footer>
+    <a class="floating-contact" href="https://wa.me/243817686705" target="_blank" rel="noopener noreferrer" aria-label="Contacter l’équipe sur WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z" />
+        <path d="M9 8.5c.3 2.2 2.3 4.2 4.6 4.7l1.2-1.1 2 .9-.3 1.9c-.1.6-.7 1-1.3.9-4.9-.8-8.8-4.8-9.5-9.4-.1-.7.4-1.3 1.1-1.4l1.8-.2.9 2L9 8.5Z" />
+      </svg>
+    </a>
+  </body>
+</html>
