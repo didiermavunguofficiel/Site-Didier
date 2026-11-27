@@ -16,6 +16,23 @@ primaryNav.querySelectorAll("a").forEach((link) => {
   });
 });
 
+let hasPreviousSitePage = false;
+if (document.referrer) {
+  try {
+    hasPreviousSitePage = new URL(document.referrer).origin === window.location.origin;
+  } catch {
+    hasPreviousSitePage = false;
+  }
+}
+
+document.querySelectorAll("[data-history-back]").forEach((link) => {
+  if (!hasPreviousSitePage) return;
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    window.history.back();
+  });
+});
+
 const bookingForm = document.querySelector("#booking-form");
 
 if (bookingForm) {
